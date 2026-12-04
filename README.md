@@ -86,18 +86,6 @@ I enjoy exploring new technologies, developing practical projects, experimenting
 
 ---
 
-## 🏆 Certifications & Achievements
-
-- Google Student Ambassador Program 2026
-- Infosys Springboard Internship
-- Deloitte Technology Job Simulation
-- Deloitte Cybersecurity Analyst
-- IBM Quantum Machine Learning
-- Cisco Python Essentials
-- Generative AI Certifications
-- TensorFlow Image Classification – Coursera
-
----
 
 ## 📈 Currently Learning
 
@@ -118,28 +106,6 @@ I enjoy exploring new technologies, developing practical projects, experimenting
 
 ---
 
-⭐ *Building, Learning, and Innovating with AI.*
-## 🧰 Languages and Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,js,react,nodejs,fastapi,tensorflow,pytorch,git,github,vscode,mongodb" />
-</p>
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kalai2006priya-art&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalai2006priya-art&layout=compact&theme=tokyonight" height="165" />
-</p>
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kalai2006priya-art&theme=tokyonight" />
-</p>
-
----
-
-<p align="center">
   <b>Thanks for visiting my profile! Let's connect and build something impactful.</b>
 </p>
